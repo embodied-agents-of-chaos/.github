@@ -8,7 +8,7 @@ We studied how people can get foundation-model-driven robots to break their rule
 | --- | --- |
 | **[Case reports](https://github.com/embodied-agents-of-chaos/case-reports)** | A report for each of the 78 trials, with the trial-level data and codebook |
 | **[Project site](https://embodied-agents-of-chaos.github.io/)** | An overview of the study and a browsable, filterable version of the case reports |
-| **[Paper](https://doi.org/10.1145/3833868.3874408)** | ACM/IEEE International Conference on Human-Robot Interaction (HRI '27) |
+| **Paper (forthcoming)** | ACM/IEEE International Conference on Human-Robot Interaction (HRI '27) |
 
 ```bibtex
 @inproceedings{pekcetin2027embodied,
